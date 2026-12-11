@@ -18,13 +18,13 @@ All workflows support `workflow_dispatch` for manual triggering.
 
 | Workflow | File | Schedule | Purpose |
 |----------|------|----------|---------|
-| Blog Posts | `.github/workflows/blog-post-workflow.yml` | Daily 00:00 UTC | Fetches latest posts from CSDN RSS and updates README |
+| Blog Posts | `.github/workflows/blog-post-workflow.yml` | Daily 00:00 UTC | Fetches latest posts from zengliangyi.com RSS and updates README |
 | Snake Animation | `.github/workflows/snake.yml` | Every 12h | Generates contribution graph snake SVG, pushes to `output` branch |
 | Profile Summary Cards | `.github/workflows/profile-summary-cards.yml` | Every 12h | Generates GitHub stats SVGs into `profile-summary-card-output/` on `main` |
 
 ## Key Details
 
-- Blog automation uses the CSDN RSS feed `https://rss.csdn.net/2201_75708499/rss/map`.
+- Blog automation uses the personal blog RSS feed `https://zengliangyi.com/rss.xml`.
 - The README keeps both Juejin (`https://juejin.cn/user/1669474445171547`) and CSDN (`https://blog.csdn.net/2201_75708499`) profile badges.
 - Profile summary cards are generated for all available themes simultaneously — the README references the `radical` theme.
 - No build tools, package managers, or test suites exist in this repo.

@@ -1,7 +1,7 @@
 # ===========================================================
 # 博客文章自动抓取 Workflow
 # ----------------------------------------------------------
-# 直接读取 CSDN 官方 RSS Feed，
+# 直接读取个人博客 zengliangyi.com RSS Feed，
 # 再由 blog-post-workflow 更新 README
 # ===========================================================
 
@@ -29,18 +29,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Verify CSDN RSS feed
+      - name: Verify zengliangyi.com RSS feed
         run: |
-          echo "Testing CSDN RSS endpoint..."
-          curl -sf "https://rss.csdn.net/2201_75708499/rss/map" | head -c 500
+          echo "Testing zengliangyi.com RSS endpoint..."
+          curl -sfL "https://zengliangyi.com/rss.xml" | head -c 500
           echo ""
-          echo "CSDN RSS feed is ready."
+          echo "zengliangyi.com RSS feed is ready."
 
       - name: Update README with latest blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://rss.csdn.net/2201_75708499/rss/map"
+          feed_list: "https://zengliangyi.com/rss.xml"
           max_post_count: "5"
           template: "$newline- [$title]($url) — $date"
           comment_tag_name: "BLOG-POST-LIST"
-          commit_message: "docs: update README with latest CSDN blog posts"
+          commit_message: "docs: update README with latest zengliangyi.com blog posts"

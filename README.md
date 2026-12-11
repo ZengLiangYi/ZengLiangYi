@@ -65,11 +65,11 @@ AI Agents · Developer Tools · Full-stack Delivery · React / Vue / Flutter / N
 <h3>Latest Blog Posts / 最新文章</h3>
 
 <!-- BLOG-POST-LIST:START -->
-- [AI 编程 5000 条对话后的复盘与反思](https://blog.csdn.net/2201_75708499/article/details/162089004) — Thu Jun 18 2026 1:59 AM
-- [我用知识图谱发现了一个重构的隐藏依赖](https://blog.csdn.net/2201_75708499/article/details/161899813) — Fri Jun 12 2026 1:00 AM
-- [用 ChatCrystal 管理团队知识：多人协作方案](https://blog.csdn.net/2201_75708499/article/details/161899777) — Fri Jun 12 2026 12:45 AM
-- [从 ChatCrystal 导出到 Obsidian 的工作流](https://blog.csdn.net/2201_75708499/article/details/161867866) — Thu Jun 11 2026 1:00 AM
-- [CLI 自动化：构建知识管理流水线](https://blog.csdn.net/2201_75708499/article/details/161867829) — Thu Jun 11 2026 12:45 AM<!-- BLOG-POST-LIST:END -->
+- [Astro + Cloudflare 图片加载慢排查：编译期 WebP 与 404 陷阱](https://zengliangyi.com/blog/astro-cloudflare-compile-webp-images/) — Sun Nov 15 2026 12:00 AM
+- [从 sql.js 迁移到 node:sqlite：WAL 与多源后台同步](https://zengliangyi.com/blog/migrate-sqljs-to-node-sqlite-wal-sync/) — Sun Nov 15 2026 12:00 AM
+- [GSC「备用网页（有适当的规范标记）」排查：Astro 尾斜杠统一与 301](https://zengliangyi.com/blog/gsc-alternate-page-trailing-slash/) — Thu Oct 29 2026 12:00 AM
+- [解决轮播图 1px 白边黑缝：CSS 亚像素舍入与 scale 方案](https://zengliangyi.com/blog/carousel-subpixel-1px-seam/) — Tue Oct 13 2026 12:00 AM
+- [Astro 静态站点接入 Google Indexing API：增量推送与缓存](https://zengliangyi.com/blog/google-indexing-incremental-cache/) — Tue Oct 13 2026 12:00 AM<!-- BLOG-POST-LIST:END -->
 
 ---
 
