@@ -42,5 +42,6 @@ jobs:
           feed_list: "https://zengliangyi.com/rss.xml"
           max_post_count: "5"
           template: "$newline- [$title]($url) — $date"
+          date_format: "UTC:yyyy-mm-dd"
           comment_tag_name: "BLOG-POST-LIST"
           commit_message: "docs: update README with latest zengliangyi.com blog posts"

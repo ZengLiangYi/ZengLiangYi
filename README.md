@@ -43,37 +43,17 @@ Full-stack · Technical SEO / GEO · AI Workflows · Product 0→1
 
 <h3>Tech Stack / 技术栈</h3>
 
-**Web / 网页**
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-
-**Desktop & Backend / 桌面与后端**
-
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Delivery / 交付部署**
-
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
----
-
-<!-- ====== GITHUB STATS ====== -->
-
-<h3>GitHub Stats / 数据概览</h3>
-
-<div align="center">
-
-<img height="160" src="./profile-summary-card-output/radical/0-profile-details.svg" />&nbsp;&nbsp;<img height="160" src="./profile-summary-card-output/radical/1-repos-per-language.svg" />
-
-</div>
 
 ---
 
@@ -82,11 +62,11 @@ Full-stack · Technical SEO / GEO · AI Workflows · Product 0→1
 <h3>Latest Blog Posts / 最新文章</h3>
 
 <!-- BLOG-POST-LIST:START -->
-- [Astro + Cloudflare 图片加载慢排查：编译期 WebP 与 404 陷阱](https://zengliangyi.com/blog/astro-cloudflare-compile-webp-images/) — Sun Nov 15 2026 12:00 AM
-- [从 sql.js 迁移到 node:sqlite：WAL 与多源后台同步](https://zengliangyi.com/blog/migrate-sqljs-to-node-sqlite-wal-sync/) — Sun Nov 15 2026 12:00 AM
-- [GSC「备用网页（有适当的规范标记）」排查：Astro 尾斜杠统一与 301](https://zengliangyi.com/blog/gsc-alternate-page-trailing-slash/) — Thu Oct 29 2026 12:00 AM
-- [解决轮播图 1px 白边黑缝：CSS 亚像素舍入与 scale 方案](https://zengliangyi.com/blog/carousel-subpixel-1px-seam/) — Tue Oct 13 2026 12:00 AM
-- [Astro 静态站点接入 Google Indexing API：增量推送与缓存](https://zengliangyi.com/blog/google-indexing-incremental-cache/) — Tue Oct 13 2026 12:00 AM<!-- BLOG-POST-LIST:END -->
+- [Astro + Cloudflare 图片加载慢排查：编译期 WebP 与 404 陷阱](https://zengliangyi.com/blog/astro-cloudflare-compile-webp-images/) — 2026-11-15
+- [从 sql.js 迁移到 node:sqlite：WAL 与多源后台同步](https://zengliangyi.com/blog/migrate-sqljs-to-node-sqlite-wal-sync/) — 2026-11-15
+- [GSC「备用网页（有适当的规范标记）」排查：Astro 尾斜杠统一与 301](https://zengliangyi.com/blog/gsc-alternate-page-trailing-slash/) — 2026-10-29
+- [解决轮播图 1px 白边黑缝：CSS 亚像素舍入与 scale 方案](https://zengliangyi.com/blog/carousel-subpixel-1px-seam/) — 2026-10-13
+- [Astro 静态站点接入 Google Indexing API：增量推送与缓存](https://zengliangyi.com/blog/google-indexing-incremental-cache/) — 2026-10-13<!-- BLOG-POST-LIST:END -->
 
 ---
 

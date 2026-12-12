@@ -57,7 +57,6 @@ jobs:
           workflows = [
               ("Latest Blog Posts", "blog-post-workflow.yml"),
               ("Generate Snake Animation", "snake.yml"),
-              ("Generate Profile Summary Cards", "profile-summary-cards.yml"),
           ]
 
           labels = {
