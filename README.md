@@ -33,9 +33,11 @@ Full-stack · Technical SEO / GEO · AI Workflows · Product 0→1
 
 <h3>Featured Work / 代表作品</h3>
 
-- **[ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal)** ![Stars](https://img.shields.io/github/stars/ZengLiangYi/ChatCrystal?style=flat-square&color=00FF41&label=%E2%98%85) — 从 0 到 1 独立完成的本地优先 AI 知识库：导入 Claude Code / Cursor / Codex 对话，提炼笔记、语义搜索、MCP 记忆。[官网](https://zengliangyi.github.io/ChatCrystal/)
-- **技术 SEO 实践** — 在 [zengliangyi.com](https://zengliangyi.com) 上做的实战记录：Search Console 问题排查、Indexing API 增量推送、图片性能优化等，见下方最新文章。
-- **[KeelDesk](https://github.com/ZengLiangYi/KeelDesk)** — Windows 11 原生桌面 MCP 运行时与开发环境工作台。
+| Project | 简介 | Stack |
+| --- | --- | --- |
+| **[ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal)**<br>![Stars](https://img.shields.io/github/stars/ZengLiangYi/ChatCrystal?style=flat-square&color=00FF41&label=%E2%98%85) | 独立开发的本地优先 AI 编程对话知识库，[官网](https://zengliangyi.github.io/ChatCrystal/) | Electron · TypeScript |
+| **[KeelDesk](https://github.com/ZengLiangYi/KeelDesk)** | Windows 11 原生桌面 MCP 运行时与开发环境工作台 | Tauri · TypeScript |
+| **[技术 SEO 实践](https://zengliangyi.com/blog/)** | 在个人站上做的技术 SEO 实战与问题排查 | Astro · Cloudflare |
 
 ---
 
