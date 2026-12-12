@@ -1,14 +1,15 @@
 <!-- ====== HEADER ====== -->
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&lines=Building+the+future%2C;one+commit+at+a+time." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&lines=Build+it.;Get+it+found.;Make+it+grow." alt="Typing SVG" /></a>
 
-**Product-minded Frontend Engineer building AI agent workflows and full-stack products.**
+**Full-stack engineer growing into growth — I build products, and I'm learning how they get found and used.**
 
-AI Agents · Developer Tools · Full-stack Delivery · React / Vue / Flutter / Next.js
+Full-stack · Technical SEO / GEO · AI Workflows · Product 0→1
 
-关注 AI Agent 与开发者工具，喜欢把想法做成能跑、能用、能持续迭代的产品。
+全栈开发出身，正在往增长方向走：能把产品做出来，也在学怎么让它被找到、被用起来。
 
+[![Website](https://img.shields.io/badge/Website-zengliangyi.com-0d1117?style=flat&logo=googlechrome&logoColor=00FF41)](https://zengliangyi.com)
 [![Juejin](https://img.shields.io/badge/Juejin-0d1117?style=flat&logo=juejin&logoColor=1E80FF)](https://juejin.cn/user/1669474445171547)
 [![CSDN](https://img.shields.io/badge/CSDN-0d1117?style=flat&logo=csdn&logoColor=FC5531)](https://blog.csdn.net/2201_75708499)
 [![Email](https://img.shields.io/badge/Email-zengliangyi.ai@gmail.com-0d1117?style=flat&logo=gmail&logoColor=EA4335)](mailto:zengliangyi.ai@gmail.com)
@@ -19,32 +20,48 @@ AI Agents · Developer Tools · Full-stack Delivery · React / Vue / Flutter / N
 
 ---
 
+<!-- ====== NOW ====== -->
+
+<h3>Now / 现在在做</h3>
+
+- 负责一个业务官网的建站、技术 SEO 和 GEO，用 AI 工作流提高内容和运营效率
+- 正在学 SEM 和社媒推广，目标是用实际增长数据验证方法
+
+---
+
+<!-- ====== FEATURED WORK ====== -->
+
+<h3>Featured Work / 代表作品</h3>
+
+- **[ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal)** ![Stars](https://img.shields.io/github/stars/ZengLiangYi/ChatCrystal?style=flat-square&color=00FF41&label=%E2%98%85) — 从 0 到 1 独立完成的本地优先 AI 知识库：导入 Claude Code / Cursor / Codex 对话，提炼笔记、语义搜索、MCP 记忆。[官网](https://zengliangyi.github.io/ChatCrystal/)
+- **技术 SEO 实践** — 在 [zengliangyi.com](https://zengliangyi.com) 上做的实战记录：Search Console 问题排查、Indexing API 增量推送、图片性能优化等，见下方最新文章。
+- **[KeelDesk](https://github.com/ZengLiangYi/KeelDesk)** — Windows 11 原生桌面 MCP 运行时与开发环境工作台。
+
+---
+
 <!-- ====== TECH STACK ====== -->
 
 <h3>Tech Stack / 技术栈</h3>
 
-**Web & App Products / Web 与应用产品**
+**Web / 网页**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+
+**Desktop & Backend / 桌面与后端**
+
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-
-**Backend & Automation / 后端与自动化**
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 
 **Delivery / 交付部署**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ---
 
