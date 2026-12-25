@@ -3,11 +3,11 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&lines=Build+it.;Get+it+found.;Make+it+grow." alt="Typing SVG" /></a>
 
-**Full-stack engineer growing into growth — I build products, and I'm learning how they get found and used.**
+**AI & Growth practitioner with a full-stack background — I build products, and I'm learning how they get found and used.**
 
-Full-stack · Technical SEO / GEO · AI Workflows · Product 0→1
+AI & Growth · Full-stack · Technical SEO / GEO · AI Workflows
 
-全栈开发出身，正在往增长方向走：能把产品做出来，也在学怎么让它被找到、被用起来。
+全栈开发底子，当前方向是 AI & Growth：能把产品做出来，也在学怎么让它被找到、被用起来。
 
 [![Website](https://img.shields.io/badge/Website-zengliangyi.com-0d1117?style=flat&logo=googlechrome&logoColor=00FF41)](https://zengliangyi.com)
 [![Juejin](https://img.shields.io/badge/Juejin-0d1117?style=flat&logo=juejin&logoColor=1E80FF)](https://juejin.cn/user/1669474445171547)
