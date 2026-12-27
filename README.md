@@ -62,11 +62,11 @@ AI & Growth · Full-stack · Technical SEO / GEO · AI Workflows
 <h3>Latest Blog Posts / 最新文章</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [Qwen4、Gemma 4 与 Muse Glimmer 1.5 对比：本地 30B 选型指南](https://zengliangyi.com/blog/qwen4-gemma4-muse-glimmer-comparison/) — Dec 26, 2026
 - [AdSense「账号未获批准」排查：隐私合规、GSC 死链与 301](https://zengliangyi.com/blog/adsense-account-not-approved-audit/) — Dec 23, 2026
 - [Astro + Cloudflare 图片加载慢排查：编译期 WebP 与 404 陷阱](https://zengliangyi.com/blog/astro-cloudflare-compile-webp-images/) — Nov 15, 2026
 - [从 sql.js 迁移到 node:sqlite：WAL 与多源后台同步](https://zengliangyi.com/blog/migrate-sqljs-to-node-sqlite-wal-sync/) — Nov 15, 2026
-- [GSC「备用网页（有适当的规范标记）」排查：Astro 尾斜杠统一与 301](https://zengliangyi.com/blog/gsc-alternate-page-trailing-slash/) — Oct 29, 2026
-- [解决轮播图 1px 白边黑缝：CSS 亚像素舍入与 scale 方案](https://zengliangyi.com/blog/carousel-subpixel-1px-seam/) — Oct 13, 2026<!-- BLOG-POST-LIST:END -->
+- [GSC「备用网页（有适当的规范标记）」排查：Astro 尾斜杠统一与 301](https://zengliangyi.com/blog/gsc-alternate-page-trailing-slash/) — Oct 29, 2026<!-- BLOG-POST-LIST:END -->
 
 ---
 
