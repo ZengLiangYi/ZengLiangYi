@@ -62,11 +62,11 @@ AI & Growth · Full-stack · Technical SEO / GEO · AI Workflows
 <h3>Latest Blog Posts / 最新文章</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [GameCube 模拟器 AI 编程风波：Dolphin PR 15094 与开源政策](https://zengliangyi.com/blog/gamecube-emulator-ai-coding-backlash/) — Dec 30, 2026
+- [Claude Code 预防 Bug 实测结果：基准数据与 PR 复盘](https://zengliangyi.com/blog/claude-code-bug-prevention-results/) — Dec 29, 2026
 - [Grok 4.8 跑分 56.8：Artificial Analysis 第 6 名全拆解](https://zengliangyi.com/blog/grok-4-8-benchmarks/) — Dec 28, 2026
 - [Qwen4、Gemma 4 与 Muse Glimmer 1.5 对比：本地 30B 选型指南](https://zengliangyi.com/blog/qwen4-gemma4-muse-glimmer-comparison/) — Dec 26, 2026
-- [AdSense「账号未获批准」排查：隐私合规、GSC 死链与 301](https://zengliangyi.com/blog/adsense-account-not-approved-audit/) — Dec 23, 2026
-- [Astro + Cloudflare 图片加载慢排查：编译期 WebP 与 404 陷阱](https://zengliangyi.com/blog/astro-cloudflare-compile-webp-images/) — Nov 15, 2026
-- [从 sql.js 迁移到 node:sqlite：WAL 与多源后台同步](https://zengliangyi.com/blog/migrate-sqljs-to-node-sqlite-wal-sync/) — Nov 15, 2026<!-- BLOG-POST-LIST:END -->
+- [AdSense「账号未获批准」排查：隐私合规、GSC 死链与 301](https://zengliangyi.com/blog/adsense-account-not-approved-audit/) — Dec 23, 2026<!-- BLOG-POST-LIST:END -->
 
 ---
 
