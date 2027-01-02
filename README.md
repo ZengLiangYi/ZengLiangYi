@@ -62,11 +62,11 @@ AI & Growth · Full-stack · Technical SEO / GEO · AI Workflows
 <h3>Latest Blog Posts / 最新文章</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [Grok 5 Beta 申请入口：怎么拿到资格、发布时间与价格](https://zengliangyi.com/blog/grok-5-beta-request/) — Jan 2, 2027
 - [Claude Code Token 消耗过高排查：缓存、子代理与上下文](https://zengliangyi.com/blog/claude-code-high-token-usage/) — Dec 30, 2026
 - [GameCube 模拟器 AI 编程风波：Dolphin PR 15094 与开源政策](https://zengliangyi.com/blog/gamecube-emulator-ai-coding-backlash/) — Dec 30, 2026
 - [Claude Opus 5.6 对比 GPT-6.3 Astra：跑分、定价与 Codex](https://zengliangyi.com/blog/opus-5-6-vs-gpt-6-3-astra/) — Dec 30, 2026
-- [Claude Code 预防 Bug 实测结果：基准数据与 PR 复盘](https://zengliangyi.com/blog/claude-code-bug-prevention-results/) — Dec 29, 2026
-- [Grok 4.8 跑分 56.8：Artificial Analysis 第 6 名全拆解](https://zengliangyi.com/blog/grok-4-8-benchmarks/) — Dec 28, 2026<!-- BLOG-POST-LIST:END -->
+- [Claude Code 预防 Bug 实测结果：基准数据与 PR 复盘](https://zengliangyi.com/blog/claude-code-bug-prevention-results/) — Dec 29, 2026<!-- BLOG-POST-LIST:END -->
 
 ---
 
